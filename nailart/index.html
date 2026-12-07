@@ -371,7 +371,7 @@
       <img class="nc-poort__foto" src="/images/kerstfoto.webp" alt="Tabitha Windels">
       <h2 id="nc-poort-titel">Krijg direct toegang tot <em>alle fiches</em></h2>
       <p>Laat je e-mailadres achter en je kan meteen aan de slag.</p>
-      <p lang="en" style="font-size:.85rem;margin-top:.3rem">🇬🇧 Leave your email to get all guides, some also in English.</p>
+      <p lang="en" style="font-size:.85rem;margin-top:.3rem">🇬🇧 Leave your email to get all guides, also in English.</p>
       <ul>
         <li>De materialenlijst van elk design</li>
         <li>Een stap voor stap uitleg als pdf</li>
@@ -467,7 +467,7 @@
 
   <!-- ========== DESIGNS ========== -->
   <section class="nc-designs" id="designs">
-    <div class="nc-engels" lang="en">🇬🇧 <strong>Welcome!</strong> Designs with an English guide have an extra button: <strong>Download in English</strong>. Tap it and the guide is saved on your device.</div>
+    <div class="nc-engels" lang="en">🇬🇧 <strong>Welcome!</strong> Every design has an extra button: <strong>Download in English</strong>. Tap it and the guide is saved on your device.</div>
     <div class="nc-spring">
       <div class="nc-spring__pil">
         <label for="nc-spring-keuze">🔎 Spring naar</label>
@@ -522,7 +522,7 @@
     /* =============================================
        DE DESIGNS
        Nieuw design toevoegen? Voeg bovenaan de lijst één regel toe:
-       { nr: 12, slug: '12-naam-design', foto: '12-naam-design.webp', naam: 'Naam', tekst: 'Korte zin', kleur: '#hex', fiche: true }
+       { nr: 12, slug: '12-naam-design', foto: '12-naam-design.webp', naam: 'Naam', tekst: 'Korte zin', kleur: '#hex', fiche: true, en: true }
        De foto hoort in /images/nailart/ en de fiche in /nailart/fiches/<slug>.pdf
        Geen foto ingevuld = "Foto volgt". fiche: false = "Fiche volgt binnenkort"
        en: true = extra knop "Download in English" naar /nailart/fiches/<slug>-en.pdf
@@ -566,53 +566,53 @@
       { nr: 42, slug: '42-lumberjack', foto: '42-lumberjack.webp', naam: 'Lumberjack', tekst: 'Een houthakkersruit met een echt stofeffect.', kleur: '#b0243a', fiche: true, en: true, vanaf: '2026-11-16T17:00:00+01:00' },
       { nr: 41, slug: '41-plaid-scarf', foto: '41-plaid-scarf.webp', naam: 'Plaid Scarf', tekst: 'Een wollige pastelruit, zacht als een sjaal.', kleur: '#8a5aa8', fiche: true, en: true, vanaf: '2026-11-15T17:00:00+01:00' },
       { nr: 40, slug: '40-knitwear', foto: '40-knitwear.webp', naam: 'Knitwear', tekst: 'Een zacht 3D-breipatroon op een matte pastelkleur.', kleur: '#8a5cc2', fiche: true, en: true, vanaf: '2026-11-14T17:00:00+01:00' },
-      { nr: 39, slug: '39-glitter-bows', foto: '39-glitter-bows.webp', naam: 'Glitter Bows', tekst: 'Gouden cat eye strikjes, laag per laag opgebouwd.', kleur: '#a57c2c', fiche: true, vanaf: '2026-11-13T17:00:00+01:00' },
-      { nr: 38, slug: '38-velvet-stars', foto: '38-velvet-stars.webp', naam: 'Velvet Stars', tekst: 'Fluwelen sterren op een matte gouden cat eye, met dauwdruppels.', kleur: '#9a6a3a', fiche: true, vanaf: '2026-11-12T17:00:00+01:00' },
-      { nr: 37, slug: '37-blue-baroque', foto: '37-blue-baroque.webp', naam: 'Blue Baroque', tekst: 'Een fluwelen barokstempel op diep of helder blauw.', kleur: '#1f3f9a', fiche: true, vanaf: '2026-11-11T17:00:00+01:00' },
-      { nr: 36, slug: '36-snowflakes', foto: '36-snowflakes.webp', naam: 'Snowflakes', tekst: 'Fonkelende sneeuwvlokken op rood of bordeaux met folie.', kleur: '#a81224', fiche: true, vanaf: '2026-11-10T17:00:00+01:00' },
-      { nr: 35, slug: '35-sakura-snow', foto: '35-sakura-snow.webp', naam: 'Sakura Snow', tekst: 'Aquarelbloesems op een perzik-roze ombre, met sneeuw.', kleur: '#c22a6e', fiche: true, vanaf: '2026-11-09T17:00:00+01:00' },
-      { nr: 34, slug: '34-blue-agate', foto: '34-blue-agate.webp', naam: 'Blue Agate', tekst: 'Een agaatlook met blauwe flakes, gemaakt in een upper form.', kleur: '#1d5fa8', fiche: true, vanaf: '2026-11-08T17:00:00+01:00' },
-      { nr: 33, slug: '33-golden-vines', foto: '33-golden-vines.webp', naam: 'Golden Vines', tekst: 'Gouden ranken op een ombre van zwart naar rood.', kleur: '#8a1420', fiche: true, vanaf: '2026-11-07T17:00:00+01:00' },
-      { nr: 32, slug: '32-frosted-prints', foto: '32-frosted-prints.webp', naam: 'Frosted Prints', tekst: 'Gestempelde bloemen en bamboe in fonkelend pigment.', kleur: '#2a4a9a', fiche: true, vanaf: '2026-11-06T17:00:00+01:00' },
-      { nr: 31, slug: '31-cateye-marble', foto: '31-cateye-marble.webp', naam: 'Cat Eye Marble', tekst: 'Een glanzend marmer met maar één cat eye.', kleur: '#6b4226', fiche: true, vanaf: '2026-11-05T17:00:00+01:00' },
-      { nr: 30, slug: '30-metal-bubble', foto: '30-metal-bubble.webp', naam: 'Metal Bubble', tekst: 'Roestrode ombre met zilveren metal vol 3D bubbels.', kleur: '#8a2a1e', fiche: true, vanaf: '2026-11-04T17:00:00+01:00' },
-      { nr: 29, slug: '29-winter-blossom', foto: '29-winter-blossom.webp', naam: 'Winter Blossom', tekst: 'Lichte bloesems in 3D op een fonkelende zwarte nacht.', kleur: '#3a4258', fiche: true, vanaf: '2026-11-03T17:00:00+01:00' },
-      { nr: 28, slug: '28-cracked-opal', foto: '28-cracked-opal.webp', naam: 'Cracked Opal', tekst: 'Een opaal van cat eye en flakes, met fijne barstjes.', kleur: '#4a3a8a', fiche: true, vanaf: '2026-11-02T17:00:00+01:00' },
-      { nr: 27, slug: '27-midnight-gold', foto: '27-midnight-gold.webp', naam: 'Midnight Gold', tekst: 'Diepblauwe cat eye met een gouden tip vol relief.', kleur: '#1f4a6e', fiche: true, vanaf: '2026-11-01T17:00:00+01:00' },
-      { nr: 26, slug: '26-trapped', foto: '26-trapped.webp', naam: 'Trapped', tekst: 'Handen achter glas, met een bebloede vingerafdruk.', kleur: '#8a1420', fiche: true, vanaf: '2026-10-31T17:00:00+01:00' },
-      { nr: 25, slug: '25-stitched', foto: '25-stitched.webp', naam: 'Stitched', tekst: 'Een gehechte wonde in 3D, met bloed dat echt lijkt.', kleur: '#8a1420', fiche: true, vanaf: '2026-10-30T17:00:00+01:00' },
-      { nr: 24, slug: '24-tortoiseshell', foto: '24-tortoiseshell.webp', naam: 'Tortoiseshell', tekst: 'Schildpad in jelly gel op koperen chrome, met bladgoud.', kleur: '#9a4a14', fiche: true, vanaf: '2026-10-29T17:00:00+01:00' },
-      { nr: 23, slug: '23-velvet-chrome', foto: '23-velvet-chrome.webp', naam: 'Velvet & Chrome', tekst: 'Fluweelzachte vlakken met lijnen van spiegelende chrome.', kleur: '#6b3a2a', fiche: true, vanaf: '2026-10-28T17:00:00+01:00' },
-      { nr: 22, slug: '22-easy-rose', foto: '22-easy-rose.webp', naam: 'Easy Rose', tekst: 'Rode cat eye rozen met gouden chrome contouren.', kleur: '#a3263a', fiche: true, vanaf: '2026-10-27T17:00:00+01:00' },
-      { nr: 21, slug: '21-nude-damask', foto: '21-nude-damask.webp', naam: 'Nude Damask', tekst: 'Een zachte cat eye glans onder een gestempeld damastpatroon.', kleur: '#8a6a3e', fiche: true, vanaf: '2026-10-26T17:00:00+01:00' },
-      { nr: 20, slug: '20-stone-shell-snake', foto: '20-stone-shell-snake.webp', naam: 'Stone, Shell or Snake?', tekst: 'Cat eye in drie tinten met een grillig patroon.', kleur: '#8a4a26', fiche: true, vanaf: '2026-10-25T17:00:00+01:00' },
-      { nr: 19, slug: '19-easy-bloom', foto: '19-easy-bloom.webp', naam: 'Easy Bloom', tekst: 'Een blooming bloem die je uitknipt met je basiskleur.', kleur: '#8a1546', fiche: true, vanaf: '2026-10-24T17:00:00+02:00' },
-      { nr: 18, slug: '18-moss-marble', foto: '18-moss-marble.webp', naam: 'Moss Marble', tekst: 'Een smoky marmer met mosgroen pigment en aquarelnerfjes.', kleur: '#5f6e2e', fiche: true, vanaf: '2026-10-23T17:00:00+02:00' },
-      { nr: 17, slug: '17-3d-texture', foto: '17-3d-texture.webp', naam: '3D Texture', tekst: 'Een gouden 3D band met textuur op een matte ondergrond.', kleur: '#6e1a3a', fiche: true, vanaf: '2026-10-22T17:00:00+02:00' },
-      { nr: 16, slug: '16-lace-pumpkin', foto: '16-lace-pumpkin.webp', naam: 'Lace pumpkin', tekst: 'Een kanten pompoen met gouden chrome en 3D vlakken.', kleur: '#8f7414', fiche: true, vanaf: '2026-10-21T18:00:00+02:00' },
-      { nr: 15, slug: '15-ocean-marble', foto: '15-ocean-marble.webp', naam: 'Ocean Marble', tekst: 'Een oceaan van jelly gel en bladgoud met schuimende golven.', kleur: '#1f5f8b', fiche: true, vanaf: '2026-10-20T18:00:00+02:00' },
-      { nr: 14, slug: '14-fluffy-pumpkin', foto: '14-fluffy-pumpkin.webp', naam: 'Fluffy pumpkin', tekst: 'Een zwarte fluffy pompoen met gouden chrome lijntjes.', kleur: '#9a7b12', fiche: true, vanaf: '2026-10-19T18:00:00+02:00' },
-      { nr: 13, slug: '13-autumn-3d', foto: '13-autumn-3d.webp', naam: 'Autumn 3D', tekst: '3D blaadjes uit een mold op een herfstmarmer.', kleur: '#6b5a2a', fiche: true, vanaf: '2026-10-18T18:00:00+02:00' },
-      { nr: 12, slug: '12-marble', foto: '12-marble.webp', naam: 'Marble', tekst: 'Een watercolor marmer met gouden chrome, in drie varianten.', kleur: '#8a6420', fiche: true, vanaf: '2026-10-17T12:00:00+02:00' },
-      { nr: 11, slug: '11-pink-scream', foto: '11-pink-scream.webp', naam: 'Pink Scream', tekst: 'Een roze masker met cat eye ogen die oplichten als je beweegt.', kleur: '#d6338a', fiche: true, vanaf: '2026-10-16T18:00:00+02:00' },
-      { nr: 10, slug: '10-lava-lines', foto: '10-lava-lines.webp', naam: 'Lava lines', tekst: 'Felle roze kleurvlakken met fijne zwarte lijntjes, in mat.', kleur: '#d6266e', fiche: true },
-      { nr: 9, slug: '09-bambi', foto: '09-bambi.webp', naam: 'Bambi', tekst: 'Zachte bruintinten met parelmoer chrome en witte vlekjes.', kleur: '#8b5e3c', fiche: true },
-      { nr: 8, slug: '08-3d-spider', foto: '08-3d-spider.webp', naam: '3D spider', tekst: 'Een spin met pootjes in relief op neon oranje.', kleur: '#f76707', fiche: true },
-      { nr: 7, slug: '07-zebra', foto: '07-zebra.webp', naam: 'Zebra', tekst: 'Een fijn zebrapatroon met een gouden chrome band.', kleur: '#1a1a1a', fiche: true },
-      { nr: 6, slug: '06-tiger', foto: '06-tiger.webp', naam: 'Tiger', tekst: 'Cat eye met golden flakes en zwarte vlekjes, in drie varianten.', kleur: '#a8741a', fiche: true },
-      { nr: 5, slug: '05-cow', foto: '05-cow.webp', naam: 'Cow', tekst: 'Fluffy cow en classic cow, afgewerkt met gouden chrome.', kleur: '#8b4a2b', fiche: true },
-      { nr: 4, slug: '04-snake', foto: '04-snake.webp', naam: 'Snake', tekst: 'Een slangenhuid met cat eye en gouden flakes die erdoor schijnen.', kleur: '#6b5a1e', fiche: true },
-      { nr: 3, slug: '03-metal-flower', foto: '03-metal-flower.webp', naam: 'Metal flower', tekst: 'Bloemen in 3D metal gel met gouden steentjes, op mat groen.', kleur: '#3f5e3a', fiche: true },
-      { nr: 2, slug: '02-gemstone', foto: '02-gemstone.webp', naam: 'Gemstone', tekst: 'Glanzende edelstenen in een gouden kader, op mat petrol.', kleur: '#1f5f73', fiche: true },
-      { nr: 1, slug: '01-herfstblaadjes', foto: '01-herfstblaadjes.webp', naam: 'Herfstblaadjes', tekst: 'Gestempelde blaadjes met diepte en gouden accenten.', kleur: '#9b1c2c', fiche: true }
+      { nr: 39, slug: '39-glitter-bows', foto: '39-glitter-bows.webp', naam: 'Glitter Bows', tekst: 'Gouden cat eye strikjes, laag per laag opgebouwd.', kleur: '#a57c2c', fiche: true, en: true, vanaf: '2026-11-13T17:00:00+01:00' },
+      { nr: 38, slug: '38-velvet-stars', foto: '38-velvet-stars.webp', naam: 'Velvet Stars', tekst: 'Fluwelen sterren op een matte gouden cat eye, met dauwdruppels.', kleur: '#9a6a3a', fiche: true, en: true, vanaf: '2026-11-12T17:00:00+01:00' },
+      { nr: 37, slug: '37-blue-baroque', foto: '37-blue-baroque.webp', naam: 'Blue Baroque', tekst: 'Een fluwelen barokstempel op diep of helder blauw.', kleur: '#1f3f9a', fiche: true, en: true, vanaf: '2026-11-11T17:00:00+01:00' },
+      { nr: 36, slug: '36-snowflakes', foto: '36-snowflakes.webp', naam: 'Snowflakes', tekst: 'Fonkelende sneeuwvlokken op rood of bordeaux met folie.', kleur: '#a81224', fiche: true, en: true, vanaf: '2026-11-10T17:00:00+01:00' },
+      { nr: 35, slug: '35-sakura-snow', foto: '35-sakura-snow.webp', naam: 'Sakura Snow', tekst: 'Aquarelbloesems op een perzik-roze ombre, met sneeuw.', kleur: '#c22a6e', fiche: true, en: true, vanaf: '2026-11-09T17:00:00+01:00' },
+      { nr: 34, slug: '34-blue-agate', foto: '34-blue-agate.webp', naam: 'Blue Agate', tekst: 'Een agaatlook met blauwe flakes, gemaakt in een upper form.', kleur: '#1d5fa8', fiche: true, en: true, vanaf: '2026-11-08T17:00:00+01:00' },
+      { nr: 33, slug: '33-golden-vines', foto: '33-golden-vines.webp', naam: 'Golden Vines', tekst: 'Gouden ranken op een ombre van zwart naar rood.', kleur: '#8a1420', fiche: true, en: true, vanaf: '2026-11-07T17:00:00+01:00' },
+      { nr: 32, slug: '32-frosted-prints', foto: '32-frosted-prints.webp', naam: 'Frosted Prints', tekst: 'Gestempelde bloemen en bamboe in fonkelend pigment.', kleur: '#2a4a9a', fiche: true, en: true, vanaf: '2026-11-06T17:00:00+01:00' },
+      { nr: 31, slug: '31-cateye-marble', foto: '31-cateye-marble.webp', naam: 'Cat Eye Marble', tekst: 'Een glanzend marmer met maar één cat eye.', kleur: '#6b4226', fiche: true, en: true, vanaf: '2026-11-05T17:00:00+01:00' },
+      { nr: 30, slug: '30-metal-bubble', foto: '30-metal-bubble.webp', naam: 'Metal Bubble', tekst: 'Roestrode ombre met zilveren metal vol 3D bubbels.', kleur: '#8a2a1e', fiche: true, en: true, vanaf: '2026-11-04T17:00:00+01:00' },
+      { nr: 29, slug: '29-winter-blossom', foto: '29-winter-blossom.webp', naam: 'Winter Blossom', tekst: 'Lichte bloesems in 3D op een fonkelende zwarte nacht.', kleur: '#3a4258', fiche: true, en: true, vanaf: '2026-11-03T17:00:00+01:00' },
+      { nr: 28, slug: '28-cracked-opal', foto: '28-cracked-opal.webp', naam: 'Cracked Opal', tekst: 'Een opaal van cat eye en flakes, met fijne barstjes.', kleur: '#4a3a8a', fiche: true, en: true, vanaf: '2026-11-02T17:00:00+01:00' },
+      { nr: 27, slug: '27-midnight-gold', foto: '27-midnight-gold.webp', naam: 'Midnight Gold', tekst: 'Diepblauwe cat eye met een gouden tip vol relief.', kleur: '#1f4a6e', fiche: true, en: true, vanaf: '2026-11-01T17:00:00+01:00' },
+      { nr: 26, slug: '26-trapped', foto: '26-trapped.webp', naam: 'Trapped', tekst: 'Handen achter glas, met een bebloede vingerafdruk.', kleur: '#8a1420', fiche: true, en: true, vanaf: '2026-10-31T17:00:00+01:00' },
+      { nr: 25, slug: '25-stitched', foto: '25-stitched.webp', naam: 'Stitched', tekst: 'Een gehechte wonde in 3D, met bloed dat echt lijkt.', kleur: '#8a1420', fiche: true, en: true, vanaf: '2026-10-30T17:00:00+01:00' },
+      { nr: 24, slug: '24-tortoiseshell', foto: '24-tortoiseshell.webp', naam: 'Tortoiseshell', tekst: 'Schildpad in jelly gel op koperen chrome, met bladgoud.', kleur: '#9a4a14', fiche: true, en: true, vanaf: '2026-10-29T17:00:00+01:00' },
+      { nr: 23, slug: '23-velvet-chrome', foto: '23-velvet-chrome.webp', naam: 'Velvet & Chrome', tekst: 'Fluweelzachte vlakken met lijnen van spiegelende chrome.', kleur: '#6b3a2a', fiche: true, en: true, vanaf: '2026-10-28T17:00:00+01:00' },
+      { nr: 22, slug: '22-easy-rose', foto: '22-easy-rose.webp', naam: 'Easy Rose', tekst: 'Rode cat eye rozen met gouden chrome contouren.', kleur: '#a3263a', fiche: true, en: true, vanaf: '2026-10-27T17:00:00+01:00' },
+      { nr: 21, slug: '21-nude-damask', foto: '21-nude-damask.webp', naam: 'Nude Damask', tekst: 'Een zachte cat eye glans onder een gestempeld damastpatroon.', kleur: '#8a6a3e', fiche: true, en: true, vanaf: '2026-10-26T17:00:00+01:00' },
+      { nr: 20, slug: '20-stone-shell-snake', foto: '20-stone-shell-snake.webp', naam: 'Stone, Shell or Snake?', tekst: 'Cat eye in drie tinten met een grillig patroon.', kleur: '#8a4a26', fiche: true, en: true, vanaf: '2026-10-25T17:00:00+01:00' },
+      { nr: 19, slug: '19-easy-bloom', foto: '19-easy-bloom.webp', naam: 'Easy Bloom', tekst: 'Een blooming bloem die je uitknipt met je basiskleur.', kleur: '#8a1546', fiche: true, en: true, vanaf: '2026-10-24T17:00:00+02:00' },
+      { nr: 18, slug: '18-moss-marble', foto: '18-moss-marble.webp', naam: 'Moss Marble', tekst: 'Een smoky marmer met mosgroen pigment en aquarelnerfjes.', kleur: '#5f6e2e', fiche: true, en: true, vanaf: '2026-10-23T17:00:00+02:00' },
+      { nr: 17, slug: '17-3d-texture', foto: '17-3d-texture.webp', naam: '3D Texture', tekst: 'Een gouden 3D band met textuur op een matte ondergrond.', kleur: '#6e1a3a', fiche: true, en: true, vanaf: '2026-10-22T17:00:00+02:00' },
+      { nr: 16, slug: '16-lace-pumpkin', foto: '16-lace-pumpkin.webp', naam: 'Lace pumpkin', tekst: 'Een kanten pompoen met gouden chrome en 3D vlakken.', kleur: '#8f7414', fiche: true, en: true, vanaf: '2026-10-21T18:00:00+02:00' },
+      { nr: 15, slug: '15-ocean-marble', foto: '15-ocean-marble.webp', naam: 'Ocean Marble', tekst: 'Een oceaan van jelly gel en bladgoud met schuimende golven.', kleur: '#1f5f8b', fiche: true, en: true, vanaf: '2026-10-20T18:00:00+02:00' },
+      { nr: 14, slug: '14-fluffy-pumpkin', foto: '14-fluffy-pumpkin.webp', naam: 'Fluffy pumpkin', tekst: 'Een zwarte fluffy pompoen met gouden chrome lijntjes.', kleur: '#9a7b12', fiche: true, en: true, vanaf: '2026-10-19T18:00:00+02:00' },
+      { nr: 13, slug: '13-autumn-3d', foto: '13-autumn-3d.webp', naam: 'Autumn 3D', tekst: '3D blaadjes uit een mold op een herfstmarmer.', kleur: '#6b5a2a', fiche: true, en: true, vanaf: '2026-10-18T18:00:00+02:00' },
+      { nr: 12, slug: '12-marble', foto: '12-marble.webp', naam: 'Marble', tekst: 'Een watercolor marmer met gouden chrome, in drie varianten.', kleur: '#8a6420', fiche: true, en: true, vanaf: '2026-10-17T12:00:00+02:00' },
+      { nr: 11, slug: '11-pink-scream', foto: '11-pink-scream.webp', naam: 'Pink Scream', tekst: 'Een roze masker met cat eye ogen die oplichten als je beweegt.', kleur: '#d6338a', fiche: true, en: true, vanaf: '2026-10-16T18:00:00+02:00' },
+      { nr: 10, slug: '10-lava-lines', foto: '10-lava-lines.webp', naam: 'Lava lines', tekst: 'Felle roze kleurvlakken met fijne zwarte lijntjes, in mat.', kleur: '#d6266e', fiche: true, en: true },
+      { nr: 9, slug: '09-bambi', foto: '09-bambi.webp', naam: 'Bambi', tekst: 'Zachte bruintinten met parelmoer chrome en witte vlekjes.', kleur: '#8b5e3c', fiche: true, en: true },
+      { nr: 8, slug: '08-3d-spider', foto: '08-3d-spider.webp', naam: '3D spider', tekst: 'Een spin met pootjes in relief op neon oranje.', kleur: '#f76707', fiche: true, en: true },
+      { nr: 7, slug: '07-zebra', foto: '07-zebra.webp', naam: 'Zebra', tekst: 'Een fijn zebrapatroon met een gouden chrome band.', kleur: '#1a1a1a', fiche: true, en: true },
+      { nr: 6, slug: '06-tiger', foto: '06-tiger.webp', naam: 'Tiger', tekst: 'Cat eye met golden flakes en zwarte vlekjes, in drie varianten.', kleur: '#a8741a', fiche: true, en: true },
+      { nr: 5, slug: '05-cow', foto: '05-cow.webp', naam: 'Cow', tekst: 'Fluffy cow en classic cow, afgewerkt met gouden chrome.', kleur: '#8b4a2b', fiche: true, en: true },
+      { nr: 4, slug: '04-snake', foto: '04-snake.webp', naam: 'Snake', tekst: 'Een slangenhuid met cat eye en gouden flakes die erdoor schijnen.', kleur: '#6b5a1e', fiche: true, en: true },
+      { nr: 3, slug: '03-metal-flower', foto: '03-metal-flower.webp', naam: 'Metal flower', tekst: 'Bloemen in 3D metal gel met gouden steentjes, op mat groen.', kleur: '#3f5e3a', fiche: true, en: true },
+      { nr: 2, slug: '02-gemstone', foto: '02-gemstone.webp', naam: 'Gemstone', tekst: 'Glanzende edelstenen in een gouden kader, op mat petrol.', kleur: '#1f5f73', fiche: true, en: true },
+      { nr: 1, slug: '01-herfstblaadjes', foto: '01-herfstblaadjes.webp', naam: 'Herfstblaadjes', tekst: 'Gestempelde blaadjes met diepte en gouden accenten.', kleur: '#9b1c2c', fiche: true, en: true }
     ];
 
     var ncBonus = [
-      { slug: 'bonus-blood-trail', foto: 'bonus-blood-trail.webp', naam: 'Blood Trail', tekst: 'Bebloede pootjes in een sneeuwwitte laag.', kleur: '#a3122a', fiche: true, vanaf: '2026-10-31T14:00:00+01:00' },
-      { slug: 'bonus-pompoen', foto: 'bonus-pompoen.webp', naam: 'Pompoen', tekst: 'Mijn populairste design op Instagram.', kleur: '#b8860b', fiche: true },
-      { slug: 'bonus-halloween-cat-eye', foto: 'bonus-halloween-cat-eye.webp', naam: 'Halloween cat eye', tekst: 'Een verborgen stempel die verschijnt in het licht.', kleur: '#24402f', fiche: true },
-      { slug: 'bonus-realistische-bloemen', foto: 'bonus-realistische-bloemen.webp', naam: 'Realistische bloemen', tekst: 'Pastel bloemetjes met diepte en relief.', kleur: '#9b6fd6', fiche: true },
-      { slug: 'bonus-burgundy', foto: 'bonus-burgundy.webp', naam: 'Burgundy nails', tekst: 'Burgundy en goud met een fluweelzacht effect.', kleur: '#7a1f3d', fiche: true }
+      { slug: 'bonus-blood-trail', foto: 'bonus-blood-trail.webp', naam: 'Blood Trail', tekst: 'Bebloede pootjes in een sneeuwwitte laag.', kleur: '#a3122a', fiche: true, en: true, vanaf: '2026-10-31T14:00:00+01:00' },
+      { slug: 'bonus-pompoen', foto: 'bonus-pompoen.webp', naam: 'Pompoen', tekst: 'Mijn populairste design op Instagram.', kleur: '#b8860b', fiche: true, en: true },
+      { slug: 'bonus-halloween-cat-eye', foto: 'bonus-halloween-cat-eye.webp', naam: 'Halloween cat eye', tekst: 'Een verborgen stempel die verschijnt in het licht.', kleur: '#24402f', fiche: true, en: true },
+      { slug: 'bonus-realistische-bloemen', foto: 'bonus-realistische-bloemen.webp', naam: 'Realistische bloemen', tekst: 'Pastel bloemetjes met diepte en relief.', kleur: '#9b6fd6', fiche: true, en: true },
+      { slug: 'bonus-burgundy', foto: 'bonus-burgundy.webp', naam: 'Burgundy nails', tekst: 'Burgundy en goud met een fluweelzacht effect.', kleur: '#7a1f3d', fiche: true, en: true }
     ];
 
     /* Cursustips: verschijnen in het raster na het aantal designs dat bij 'na' staat */
