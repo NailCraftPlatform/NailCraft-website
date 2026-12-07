@@ -1,7 +1,9 @@
 // Aanmelding via de pop-up op /nailart/?via=tiktok
-// Maakt de inschrijving aan in Kit en geeft de tag BE NAILART.
-// Die tag start in Kit automatisch de sequence "Nail art challenge (tag: BE NAILART)".
+// Maakt de inschrijving aan in Kit en geeft een tag volgens de gekozen taal:
+// - Nederlands: BE NAILART, start de sequence "Nail art challenge (tag: BE NAILART)"
+// - English: EN NAILART, start de sequence "Nail art challenge EN (tag: EN NAILART)"
 const TAG_NAILART = 24648309;
+const TAG_NAILART_EN = 26991256;
 
 export default async function handler(req, res) {
   if (req.method !== 'POST') {
@@ -9,7 +11,8 @@ export default async function handler(req, res) {
     return;
   }
 
-  const { email, voornaam, t } = req.body || {};
+  const { email, voornaam, t, taal } = req.body || {};
+  const tagId = taal === 'en' ? TAG_NAILART_EN : TAG_NAILART;
 
   // Spamcontrole: een mens heeft minstens een seconde nodig om het formulier in te vullen.
   // (Geen verborgen veld meer: browsers vulden dat soms automatisch in, waardoor echte inschrijvingen wegvielen.)
@@ -44,8 +47,8 @@ export default async function handler(req, res) {
       return;
     }
 
-    // 2. Tag BE NAILART geven (start de sequence)
-    const tag = await fetch(`https://api.kit.com/v4/tags/${TAG_NAILART}/subscribers`, {
+    // 2. Tag BE NAILART of EN NAILART geven (start de juiste sequence)
+    const tag = await fetch(`https://api.kit.com/v4/tags/${tagId}/subscribers`, {
       method: 'POST', headers: kitHeaders, body: JSON.stringify({ email_address: adres }),
     });
     if (!tag.ok) {

@@ -294,6 +294,14 @@
     .nc-poort input:focus { outline: none; border-color: var(--nc-paars); }
     .nc-poort .nc-btn { width: 100%; font-size: 1rem; padding: .95rem 1.4rem; }
     .nc-poort .nc-btn[disabled] { opacity: .6; cursor: wait; transform: none; }
+    .nc-poort__taal { border: 0; padding: 0; margin: 0 0 .2rem; display: flex; gap: .5rem; flex-wrap: wrap; }
+    .nc-poort__taal legend { width: 100%; font-size: .85rem; font-weight: 600; color: var(--nc-tekst); margin-bottom: .45rem; }
+    .nc-poort__taal legend span { font-weight: 400; color: var(--nc-tekst-zacht); }
+    .nc-poort__taal label { flex: 1; cursor: pointer; }
+    .nc-poort__taal input { position: absolute; opacity: 0; pointer-events: none; }
+    .nc-poort__taal label span { display: block; border: 2px solid #e3d4f0; border-radius: 50px; padding: .6rem .8rem; font-size: .95rem; font-weight: 600; color: var(--nc-tekst-zacht); background: #fcf9ff; transition: all .15s; }
+    .nc-poort__taal input:checked + span { border-color: var(--nc-paars); background: var(--nc-paars); color: #fff; }
+    .nc-poort__taal input:focus-visible + span { outline: 2px solid var(--nc-paars); outline-offset: 2px; }
     .nc-poort__fout { color: #b3261e; font-size: .88rem; min-height: 1.2em; }
     .nc-poort__klein { font-size: .74rem !important; margin-top: .8rem; line-height: 1.45 !important; }
     .nc-poort__klein a { color: var(--nc-paars); text-decoration: underline; }
@@ -378,12 +386,18 @@
         <li>Elke week een greep uit de nieuwe designs in je mailbox</li>
       </ul>
       <form id="nc-poort-form" novalidate>
+        <fieldset class="nc-poort__taal">
+          <legend>In welke taal wil je mijn mails? <span lang="en">/ Which language?</span></legend>
+          <label><input type="radio" name="taal" value="nl" checked><span>🇧🇪 Nederlands</span></label>
+          <label lang="en"><input type="radio" name="taal" value="en"><span>🇬🇧 English</span></label>
+        </fieldset>
         <input type="text" name="voornaam" placeholder="Je voornaam" autocomplete="given-name">
         <input type="email" name="email" placeholder="Je e-mailadres" autocomplete="email" required>
         <button type="submit" class="nc-btn nc-btn--oranje">Geef me toegang ✨</button>
         <div class="nc-poort__fout" id="nc-poort-fout" role="alert"></div>
       </form>
-      <p class="nc-poort__klein">Je krijgt af en toe een mail van mij met nail art en tips. Uitschrijven kan altijd met één klik. Lees hoe ik met je gegevens omga in de <a href="/privacy.html" target="_blank" rel="noopener">privacyverklaring</a>.</p>
+      <p class="nc-poort__klein" id="nc-poort-klein-en" lang="en" hidden>You'll get an email from me now and then with nail art and tips. You can unsubscribe anytime with one click. Read how I handle your data in the <a href="/privacy.html" target="_blank" rel="noopener">privacy statement</a> (in Dutch).</p>
+      <p class="nc-poort__klein" id="nc-poort-klein">Je krijgt af en toe een mail van mij met nail art en tips. Uitschrijven kan altijd met één klik. Lees hoe ik met je gegevens omga in de <a href="/privacy.html" target="_blank" rel="noopener">privacyverklaring</a>.</p>
     </div>
   </div>
 
@@ -757,32 +771,50 @@
     (function () {
       var form = document.getElementById('nc-poort-form');
       var fout = document.getElementById('nc-poort-fout');
+      var knopTekst = { nl: 'Geef me toegang ✨', en: 'Give me access ✨' };
+      function taal() { return form.querySelector('input[name=taal]:checked').value; }
+      // Komt iemand al met ?lang=en binnen, dan staat English meteen aangeduid
+      if (/[?&]lang=en\b/.test(location.search)) form.querySelector('input[value=en]').checked = true;
+      function zetTaal() {
+        var en = taal() === 'en';
+        form.voornaam.placeholder = en ? 'Your first name' : 'Je voornaam';
+        form.email.placeholder = en ? 'Your email address' : 'Je e-mailadres';
+        form.querySelector('button').textContent = knopTekst[en ? 'en' : 'nl'];
+        document.getElementById('nc-poort-klein').hidden = en;
+        document.getElementById('nc-poort-klein-en').hidden = !en;
+        fout.textContent = '';
+      }
+      form.querySelectorAll('input[name=taal]').forEach(function (r) { r.addEventListener('change', zetTaal); });
+      zetTaal();
       form.addEventListener('submit', function (e) {
         e.preventDefault();
         var email = form.email.value.trim();
+        var t = taal();
         if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) {
-          fout.textContent = 'Vul een geldig e-mailadres in.';
+          fout.textContent = t === 'en' ? 'Please enter a valid email address.' : 'Vul een geldig e-mailadres in.';
           form.email.focus();
           return;
         }
         fout.textContent = '';
         var knop = form.querySelector('button');
         knop.disabled = true;
-        knop.textContent = 'Even geduld…';
+        knop.textContent = t === 'en' ? 'One moment…' : 'Even geduld…';
         fetch('/api/nailart-aanmelden', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ email: email, voornaam: form.voornaam.value, t: Math.round(performance.now()) })
+          body: JSON.stringify({ email: email, voornaam: form.voornaam.value, taal: t, t: Math.round(performance.now()) })
         }).then(function (r) {
           if (!r.ok) throw new Error('status ' + r.status);
           try { localStorage.setItem('nc_nailart_toegang', '1'); } catch (x) {}
-          if (typeof window.fbq === 'function') fbq('track', 'Lead', { content_name: 'Nailart TikTok' });
+          if (typeof window.fbq === 'function') fbq('track', 'Lead', { content_name: t === 'en' ? 'Nailart TikTok EN' : 'Nailart TikTok' });
+          // Engelstaligen zien meteen het Engelse welkomstblokje
+          if (t === 'en') document.documentElement.classList.add('nc-en');
           document.documentElement.classList.remove('nc-slot-dicht');
           window.scrollTo(0, 0);
         }).catch(function () {
-          fout.textContent = 'Er ging iets mis. Probeer het nog eens.';
+          fout.textContent = t === 'en' ? 'Something went wrong. Please try again.' : 'Er ging iets mis. Probeer het nog eens.';
           knop.disabled = false;
-          knop.textContent = 'Geef me toegang ✨';
+          knop.textContent = knopTekst[t];
         });
       });
     })();
