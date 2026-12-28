@@ -68,6 +68,19 @@
       #nc-qnav { top: 84px !important; }
     }
     .nc-nav__cta:hover { background: #7a1e8e !important; color: #fff !important; }
+    /* Smalle laptops en tablets: compacter menu zodat alles op één regel past */
+    .nc-nav__links a { white-space: nowrap; }
+    .nc-nav__logo { flex-shrink: 0; }
+    @media(min-width: 901px) and (max-width: 1300px) {
+      .nc-nav__links { gap: 1.4rem; }
+      .nc-nav__links a { font-size: 1rem; }
+      .nc-nav__cta { padding: .6rem 1.2rem; font-size: .95rem; }
+    }
+    @media(min-width: 901px) and (max-width: 1040px) {
+      .nc-nav__links { gap: 1rem; }
+      .nc-nav__links a { font-size: .92rem; }
+      .nc-nav__cta { padding: .5rem 1rem; font-size: .88rem; }
+    }
     .nc-nav__toggle { display: none; flex-direction: column; gap: 5px; cursor: pointer; background: none; border: none; padding: 4px; }
     .nc-nav__toggle span { display: block; width: 24px; height: 2px; background: var(--nc-tekst); border-radius: 2px; transition: all .3s; }
     .nc-nav__mobile { display: none; position: fixed; top: 70px; left: 0; right: 0; background: #fff; border-bottom: 1px solid rgba(156,40,177,.1); padding: 1.5rem 5vw; flex-direction: column; gap: 1rem; z-index: 999; box-shadow: 0 8px 24px rgba(0,0,0,.08); }
@@ -568,6 +581,7 @@
       <li><a href="index.html">Home</a></li>
       <li><a href="online-opleidingen.html">Online Opleidingen</a></li>
       <li><a href="salespaginas/the-nailstylist.html">The Nailstylist</a></li>
+      <li><a href="/nailart/">Nail Art</a></li>
       <li><a href="over.html">Over</a></li>
       <li><a href="blog.html" class="active">Blog</a></li>
       <li><a href="online-opleidingen.html#nc-quiz-widget" class="nc-nav__cta">Cursuskiezer →</a></li>
@@ -599,6 +613,7 @@
     <a href="index.html">Home</a>
     <a href="online-opleidingen.html">Online Opleidingen</a>
     <a href="salespaginas/the-nailstylist.html">The Nailstylist</a>
+    <a href="/nailart/">Nail Art</a>
     <a href="over.html">Over</a>
     <a href="blog.html">Blog</a>
     <a href="online-opleidingen.html#nc-quiz-widget">Cursuskiezer →</a>

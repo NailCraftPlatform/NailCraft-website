@@ -156,6 +156,19 @@
     }
     .nc-nav__cta:hover { background: #7a1e8e !important; color: #fff !important; }
     /* Hamburger mobiel */
+    /* Smalle laptops en tablets: compacter menu zodat alles op één regel past */
+    .nc-nav__links a { white-space: nowrap; }
+    .nc-nav__logo { flex-shrink: 0; }
+    @media(min-width: 901px) and (max-width: 1300px) {
+      .nc-nav__links { gap: 1.4rem; }
+      .nc-nav__links a { font-size: 1rem; }
+      .nc-nav__cta { padding: .6rem 1.2rem; font-size: .95rem; }
+    }
+    @media(min-width: 901px) and (max-width: 1040px) {
+      .nc-nav__links { gap: .8rem; }
+      .nc-nav__links a { font-size: .85rem; }
+      .nc-nav__cta { padding: .5rem .9rem; font-size: .85rem; }
+    }
     .nc-nav__toggle {
       display: none; flex-direction: column; gap: 5px; cursor: pointer;
       background: none; border: none; padding: 4px;
@@ -327,6 +340,7 @@
       <li><a href="index.html">Home</a></li>
       <li><a href="online-opleidingen.html">Online Opleidingen</a></li>
       <li><a href="salespaginas/the-nailstylist.html">The Nailstylist</a></li>
+      <li><a href="/nailart/">Nail Art</a></li>
       <li><a href="over.html">Over</a></li>
       <li><a href="blog.html">Blog</a></li>
       <li><a href="https://app.kennis.shop/login" target="_blank" rel="noopener">Inloggen</a></li>
@@ -342,6 +356,7 @@
     <a href="index.html">Home</a>
     <a href="online-opleidingen.html">Online Opleidingen</a>
     <a href="salespaginas/the-nailstylist.html">The Nailstylist</a>
+    <a href="/nailart/">Nail Art</a>
     <a href="over.html">Over</a>
     <a href="blog.html">Blog</a>
     <a href="online-opleidingen.html#nc-quiz-widget">Cursuskiezer →</a>
