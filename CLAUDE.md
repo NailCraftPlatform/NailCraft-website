@@ -9,7 +9,8 @@ Statische website voor NailCraft Platform (www.nailcraft.be), online nagelschool
 - Werkmap: `NailCraft-website/` (gekoppeld aan GitHub-repo NailCraftPlatform/NailCraft-website)
 - Afbeeldingen: `images/`
 - Salespagina's: `salespaginas/`
-- Verborgen/interne pagina's (noindex, nergens gelinkt): `tools/kleurapplicatie.html`, `tools/snelheidsscan.html`, `nailart/index.html`, `sitekaart-intern.html`, en `certificaat.html` (certificaatgenerator voor alle praktijkcursussen; kies cursus, typ naam en jaar, "Opslaan als PDF"; handtekening staat in `images/handtekening-tabitha.png`)
+- Verborgen/interne pagina's (noindex, nergens gelinkt): `tools/kleurapplicatie.html`, `tools/snelheidsscan.html`, `sitekaart-intern.html`, en `certificaat.html` (certificaatgenerator voor alle praktijkcursussen; kies cursus, typ naam en jaar, "Opslaan als PDF"; handtekening staat in `images/handtekening-tabitha.png`)
+- Nail art pagina: `nailart/index.html` (openbaar, in het menu als "Nail Art"). Nooit een pop-up op de gewone `/nailart/`, enkel via `?via=tiktok`. Nieuwe designs: lijst `ncNieuw`, zonder pdf-fiche. Werkwijze staat in `../nailart-fiches/OVERZICHT.md`
 - Juridische pagina's: `privacy.html` (privacyverklaring + bedrijfsgegevens), `cookiebeleid.html`, `algemene-voorwaarden.html`. Elke footer linkt naar "Privacy en bedrijfsgegevens". Houd namen van leveranciers (Vercel, enz.) vaag in deze teksten.
 - Lettertypes worden zelf gehost in `fonts/` (nooit Google Fonts laden, privacy).
 
